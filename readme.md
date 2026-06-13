@@ -16,4 +16,3 @@ pricing research techniques.
 - Groq API (LLaMA 3.3 70B)
 - python-dotenv (secrets management)
 
-## Project Structure
